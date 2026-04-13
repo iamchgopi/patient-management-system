@@ -1,0 +1,121 @@
+{
+  "patients": [
+    {
+      "name": "Mark Johnson",
+      "email": "mark@some-email-provider.net",
+      "passwordHash": "$2b$10$YfUiXPFsc4Y9lrplgCozQ.DfpBTzhl9dq3QjbafpvILd5Tzi66wia",
+      "_id": "1"
+    },
+    {
+      "name": "Lisa Smith",
+      "email": "lisa@some-email-provider.net",
+      "passwordHash": "$2b$10$sjgFyR19VfQTlukDUiouyORcGJ2UPyUS174Lr4YYvMsRpDzbrlL2y",
+      "_id": "2"
+    },
+    {
+      "name": "Kushal Kumar",
+      "email": "kushal@gmail.com",
+      "passwordHash": "$2b$10$TilMYhOG5iQ7O2M0iK3YHuQZixFla1aWofCL2D6peHOHTP8Isorjy",
+      "_id": "3"
+    }
+  ],
+  "appointments": [
+    {
+      "patientId": "1",
+      "provider": "Dr Kim West",
+      "datetime": "2026-04-16T16:30:00.000-07:00",
+      "repeat": "weekly",
+      "_id": "1"
+    },
+    {
+      "patientId": "1",
+      "provider": "Dr Lin James",
+      "datetime": "2026-04-19T18:30:00.000-07:00",
+      "repeat": "monthly",
+      "_id": "2"
+    },
+    {
+      "patientId": "2",
+      "provider": "Dr Sally Field",
+      "datetime": "2026-04-22T18:15:00.000-07:00",
+      "repeat": "monthly",
+      "_id": "3"
+    },
+    {
+      "patientId": "2",
+      "provider": "Dr Lin James",
+      "datetime": "2026-04-25T20:00:00.000-07:00",
+      "repeat": "weekly",
+      "_id": "4"
+    }
+  ],
+  "prescriptions": [
+    {
+      "patientId": "1",
+      "medication": "Lexapro",
+      "dosage": "5mg",
+      "quantity": 2,
+      "refillOn": "2026-04-05",
+      "refillSchedule": "monthly",
+      "_id": "1"
+    },
+    {
+      "patientId": "1",
+      "medication": "Ozempic",
+      "dosage": "1mg",
+      "quantity": 1,
+      "refillOn": "2026-04-10",
+      "refillSchedule": "monthly",
+      "_id": "2"
+    },
+    {
+      "patientId": "2",
+      "medication": "Metformin",
+      "dosage": "500mg",
+      "quantity": 2,
+      "refillOn": "2026-04-15",
+      "refillSchedule": "monthly",
+      "_id": "3"
+    },
+    {
+      "patientId": "2",
+      "medication": "Diovan",
+      "dosage": "100mg",
+      "quantity": 1,
+      "refillOn": "2026-04-25",
+      "refillSchedule": "monthly",
+      "_id": "4"
+    }
+  ],
+  "catalog": {
+    "medications": [
+      "Diovan",
+      "Lexapro",
+      "Metformin",
+      "Ozempic",
+      "Prozac",
+      "Seroquel",
+      "Tegretol"
+    ],
+    "dosages": [
+      "1mg",
+      "2mg",
+      "3mg",
+      "5mg",
+      "10mg",
+      "25mg",
+      "50mg",
+      "100mg",
+      "250mg",
+      "500mg",
+      "1000mg"
+    ],
+    "_id": "1"
+  },
+  "counters": {
+    "patient": 3,
+    "appointment": 4,
+    "prescription": 4,
+    "catalog": 1
+  }
+}

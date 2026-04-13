@@ -1,0 +1,15 @@
+{
+  "name": "mini-emr-patient-portal",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently \"npm.cmd run dev --workspace server\" \"npm.cmd run dev --workspace client\"",
+    "build": "npm.cmd run build --workspace client",
+    "start": "npm.cmd run start --workspace server",
+    "seed": "npm.cmd run seed --workspace server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
